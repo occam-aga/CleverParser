@@ -1,0 +1,5 @@
+.env
+.vscode/launch.json
+__pycache__
+cache
+ai_opinion_summary.txt
